@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Estifer 👋
 
-<!--
-**EstifersonGutierrez/EstifersonGutierrez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Finance student (Universidad del Rosario, Bogotá) with a minor in Marketing.
+I build AI tools for finance and business, using AI-assisted coding.
 
-Here are some ideas to get you started:
+**Currently building (Dec 2026 – Feb 2027)**
+- AI assistant that answers customer messages for small businesses
+- Data and AI system for a family restaurant
+- Portfolio optimizer with rule-based rebalancing
+- Strategy lab and trading bots (paper trading first)
+- Fat-tails risk study (VaR beyond the normal distribution)
+- AI equity analyst (bull vs. bear case)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Languages: Spanish (native) · English (B2) · French (learning)
